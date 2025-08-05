@@ -1,0 +1,17 @@
+<h2>Saved Health Records</h2>
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>DOB</th>
+    <th>Weight</th>
+    <th>Height</th>
+  </tr>
+  {% for r in records %}
+  <tr>
+    <td>{{ r.name }}</td>
+    <td>{{ r.dob }}</td>
+    <td>{{ r.weight }}</td>
+    <td>{{ r.height }}</td>
+  </tr>
+  {% endfor %}
+</table>
